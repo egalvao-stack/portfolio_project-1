@@ -1,0 +1,4 @@
+.gitkeep
+temp_bg.png
+temp_bullet.png
+temp_player.png
